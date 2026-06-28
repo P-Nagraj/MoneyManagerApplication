@@ -1,0 +1,36 @@
+.transaction-item{
+    display: flex;
+    align-items: center;
+    border: 1px solid #d7dfe9;
+    border-top: none;
+    padding: 12px;
+}
+.transaction-item p {
+  width: 33%;
+  margin: 0;
+}
+.delete-img {
+  width: 20px;
+}
+  .delete-btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media screen and (max-width: 576px) {
+  .transaction-item {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .delete-img {
+    width: 18px;
+
+  }
+
+}

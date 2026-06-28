@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+.app-container{
+    min-height: 100vh;
+    padding: 30px;
+    font-family: "Roboto";
+    background-color:white;
+
+}
+.top-card{
+    background-image: url("https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+.top-card h1{
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+.top-card p{
+    color:#475569 ;
+}
+.money {
+  color: #0b69ff;
+  font-weight: bold;
+}
+.bottom-section{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+  
+   
+
+}
+.transaction-form,
+.history-container {
+  border: 1px solid #d7dfe9;
+  border-radius: 15px;
+  padding: 25px;
+  background-color: #ffffff;
+}
+.transaction-form{
+    width:35%
+}
+.history-container {
+  width: 65%;
+ 
+}
+.transaction-form h1,
+.history-container h1 {
+  font-size: 24px;
+  color: #1e293b;
+}
+.transaction-form label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #7e858e;
+  font-size: 12px;
+  font-weight: 600;
+}
+.transaction-form input,
+.transaction-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  outline: none;
+  margin-bottom: 15px;
+}
+.add-button {
+  width: 100px;
+  padding: 10px;
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.history-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.history-header{
+    display: flex;
+    border: 1px solid #d7dfe9;
+    padding: 12px;
+    font-weight: bold;
+}
+.history-header p {
+  width: 90%;
+  margin: 0;
+}
+@media screen and (max-width:576px){
+    .app-container{
+        padding: 15px;
+    }
+    .top-card{
+        padding: 25px;
+    }
+     .top-card h1 {
+    font-size: 24px;
+  }
+    .transaction-form,.history-container{
+    padding: 15px;
+    width: 100%;
+  }
+  .bottom-section{
+    display: flex;
+    flex-direction: column;
+  }
+   .history-header {
+    font-size: 14px;
+  }
+
+}
